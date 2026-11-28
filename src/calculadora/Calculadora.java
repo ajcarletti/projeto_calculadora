@@ -1,10 +1,23 @@
-package calculadora.calculadora;
 
+package calculadora;
 
-
+/**
+ * Classe responsável por realizar operações matemáticas básicas
+ * utilizadas no aplicativo FinançApp.
+ *
+ * @author Anna
+ * @version 1.0
+ */
 public class Calculadora {
 
-  
+    /**
+     * Realiza operações matemáticas entre dois números inteiros.
+     *
+     * @param a primeiro número inteiro
+     * @param b segundo número inteiro
+     * @param op operador matemático (+, -, *, /)
+     * @return resultado da operação ou zero em caso de erro
+     */
     public int calc(int a, int b, String op) {
 
         if (op == null) {

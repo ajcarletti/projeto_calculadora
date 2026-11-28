@@ -1,5 +1,12 @@
-package calculadora.calculadora;
 
+package calculadora;
+
+/**
+ * Classe responsável por executar os testes da calculadora.
+ *
+ * @author Anna
+ * @version 1.0
+ */
 public class TesteCalculadora {
 
     public static void main(String[] args) {
@@ -14,7 +21,13 @@ public class TesteCalculadora {
         testar("Operação inválida", calculadora.calc(10, 5, "%"), 0);
     }
 
-    
+    /**
+     * Compara o resultado obtido com o resultado esperado.
+     *
+     * @param operacao nome da operação testada
+     * @param obtido resultado retornado pela calculadora
+     * @param esperado resultado esperado
+     */
     public static void testar(String operacao, int obtido, int esperado) {
 
         System.out.println("---------------------------");
