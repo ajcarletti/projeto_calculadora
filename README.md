@@ -39,9 +39,8 @@ Divisão por zero.
 Operações inválidas.
 Evidências dos testes
 
-Insira abaixo os prints reais da execução dos testes.
+<img width="1171" height="598" alt="image" src="https://github.com/user-attachments/assets/95d55ec4-1e7a-4a20-a0f6-7014bfba2911" />
 
-!Execução dos testes
 
 6. Refatoração
 
@@ -76,4 +75,4 @@ java -cp bin calculadora.TesteCalculadora
 
 Projeto desenvolvido individualmente para fins acadêmicos.
 
-GitHub: [Insira aqui o link do seu repositório]
+GitHub: https://github.com/ajcarletti/projeto_calculadora.git
